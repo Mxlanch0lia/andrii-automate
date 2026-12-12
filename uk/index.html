@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="uk" data-root="../" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrii · Автоматизація зі ШІ для малого бізнесу в Гамбурзі</title>
+<meta name="description" content="П’ять послуг для малого бізнесу: ШІ-асистент, сайт із чатом, власна система онлайн-запису, відсортовані заявки й чисті товарні дані. Орієнтовні ціни від 30 €.">
+<meta name="theme-color" content="#E7EAE8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%231F5A46'/%3E%3Ccircle cx='11' cy='10' r='5' fill='%2363A98E' opacity='.7'/%3E%3C/svg%3E">
+<script>(function(){var d=document.documentElement;d.classList.add('js');var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='dark'&&t!=='light')t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.theme=t})()</script>
+<link rel="alternate" hreflang="de" href="../">
+<link rel="alternate" hreflang="en" href="../en/">
+<link rel="alternate" hreflang="ru" href="../ru/">
+<link rel="alternate" hreflang="uk" href="../uk/">
+<link rel="alternate" hreflang="x-default" href="../">
+<link rel="preload" href="../fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/sections.css">
+</head>
+<body>
+<a class="skip" href="#leistungen" data-t="nav.skip">До вмісту</a>
+
+<header class="site-head">
+  <div class="nav wrap">
+    <a class="brand" href="#"><i aria-hidden="true"></i>Andrii</a>
+    <nav class="links" id="links" aria-label="Основна навігація" data-t-attr="aria-label:nav.main">
+      <span class="ind" aria-hidden="true"></span>
+      <a href="#leistungen" data-t="nav.services">Послуги</a>
+      <a href="#pakete" data-t="nav.packages">Пакети</a>
+      <a href="#beispiele" data-t="nav.examples">Приклади</a>
+      <a href="#ablauf" data-t="nav.process">Етапи</a>
+      <a href="#ueber-mich" data-t="nav.about">Про мене</a>
+      <a href="#fragen" data-t="nav.faq">Запитання</a>
+    </nav>
+    <div class="tools">
+      <button class="theme" id="theme" type="button" aria-pressed="false" aria-label="Увімкнути темне оформлення" data-label-dark="Увімкнути темне оформлення" data-label-light="Увімкнути світле оформлення" data-t-attr="data-label-dark:theme.dark;data-label-light:theme.light;aria-label:theme.dark"><span class="knob" aria-hidden="true"></span></button>
+      <div class="lang">
+        <button class="lang-btn" id="lang" type="button" aria-expanded="false" aria-controls="lang-list" aria-label="Вибрати мову" data-t-attr="aria-label:lang.label"><span class="full">Українська</span><span class="short">UK</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <ul class="lang-list" id="lang-list">
+          <li><a href="../" lang="de" hreflang="de">Deutsch</a></li>
+          <li><a href="../en/" lang="en" hreflang="en">English</a></li>
+          <li><a href="../ru/" lang="ru" hreflang="ru">Русский</a></li>
+          <li><a href="../uk/" lang="uk" hreflang="uk" aria-current="true">Українська</a></li>
+        </ul>
+      </div>
+      <a class="btn soft small" href="#kontakt" data-t="nav.contact">Контакт</a>
+      <button class="menu-btn" id="menu" type="button" aria-label="Меню" aria-expanded="false" aria-controls="links" data-t-attr="aria-label:nav.menu"><span aria-hidden="true"></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div>
+      <p class="role in0" style="--i:0" data-t="hero.role">Автоматизація зі ШІ для малого бізнесу · Гамбург</p>
+      <h1 class="in0" style="--i:1" data-t="hero.title">Менше рутини, <span>більше часу</span> для ваших клієнтів</h1>
+      <p class="lead in0" style="--i:2" data-t="hero.lead">П’ять послуг для малого бізнесу: асистент, який відповідає на запитання клієнтів, сайт із чатом, власна система онлайн-запису, відсортовані заявки й чисті товарні дані.</p>
+      <div class="cta in0" style="--i:3">
+        <a class="btn green" href="#kontakt" data-t="hero.cta1">Зв’язатися</a>
+        <a class="btn soft" href="#leistungen" data-t="hero.cta2">Переглянути послуги</a>
+      </div>
+    </div>
+
+    <div class="scene">
+      <div class="ball g" aria-hidden="true"></div>
+      <div class="archy" aria-hidden="true"></div>
+      <div class="sheet">
+        <div class="hd"><b data-t="hero.sheet.title">Послуги</b><span data-t="hero.sheet.prices">Орієнтовні ціни</span></div>
+        <ul>
+          <li data-t="hero.sheet.web"><span>Сайт із ШІ-чатом</span><span>від 100 €</span></li>
+          <li data-t="hero.sheet.assist"><span>ШІ-асистент</span><span>від 290 €</span></li>
+          <li data-t="hero.sheet.booking"><span>Власна система запису</span><span>від 290 €</span></li>
+          <li data-t="hero.sheet.inquiry"><span>Сортування заявок</span><span>від 90 €</span></li>
+          <li data-t="hero.sheet.data"><span>Товарні дані</span><span>від 30 €</span></li>
+        </ul>
+        <p class="ft" data-t="hero.sheet.note">У пакеті дешевше: знижка 10 % на дві послуги, 15 % — на три й більше</p>
+      </div>
+      <div class="face"><i aria-hidden="true"></i><span data-t="hero.face.role"><b>Andrii</b>Гамбург · німецька, англійська,<br>російська, українська</span></div>
+      <div class="ball w" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="section" id="leistungen">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2 data-t="svc.head.title">П’ять послуг — окремо або <span>пакетом</span></h2>
+        <p data-t="svc.head.text">Орієнтовні ціни. Залежно від обсягу роботи ціна може бути вищою.</p>
+      </div>
+
+      <div class="bento">
+        <a class="tile is-green t1" href="../uk/leistungen/website/" data-reveal style="--d:0">
+          <span class="who" data-t="svc.web.who">Для будь-якого бізнесу</span>
+          <h3 data-t="svc.web.title">Сайт із ШІ-чатом</h3>
+          <p data-t="svc.web.text">Від простої сторінки до сайту з калькулятором цін, картою та власною адресою.</p>
+          <div class="foot"><div class="price" data-t="svc.web.price">від 100 €<small>залежно від обсягу та оформлення</small></div><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </a>
+        <a class="tile w2 branch" href="../uk/leistungen/ki-assistent/" data-reveal style="--d:1">
+          <span class="who" data-t="svc.assist.who"><b>Додаток до сайту</b> · для студій, салонів та інших послуг</span>
+          <h3 data-t="svc.assist.title">ШІ-асистент для вашого сайту</h3>
+          <p data-t="svc.assist.text">Відповідає на запитання про ціни, тривалість і підготовку цілодобово та веде до вашого онлайн-запису.</p>
+          <div class="foot"><div class="price" data-t="svc.assist.price">від 290 €<small>плюс від 29 € на місяць</small></div><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </a>
+        <a class="tile branch" href="../uk/leistungen/buchungssystem/" data-reveal style="--d:2">
+          <span class="who" data-t="svc.booking.who"><b>Додаток до сайту</b> · для студій і салонів</span>
+          <h3 data-t="svc.booking.title">Власна система запису</h3>
+          <p data-t="svc.booking.text">Онлайн-запис на вашому сайті, за вашими правилами — замість стороннього сервісу.</p>
+          <div class="foot"><div class="price" data-t="svc.booking.price">від 290 €</div><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </a>
+        <a class="tile branch" href="../uk/leistungen/anfragen/" data-reveal style="--d:3">
+          <span class="who" data-t="svc.inquiry.who"><b>Додаток до сайту</b> · з контактною формою</span>
+          <h3 data-t="svc.inquiry.title">Автоматичне сортування заявок</h3>
+          <p data-t="svc.inquiry.text">Кожна заявка відсортована й надходить на вашу пошту з чернеткою відповіді.</p>
+          <div class="foot"><div class="price" data-t="svc.inquiry.price">від 90 €</div><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </a>
+        <a class="tile w2" href="../uk/leistungen/produktdaten/" data-reveal style="--d:2">
+          <span class="who" data-t="svc.data.who">Для інтернет-магазинів</span>
+          <h3 data-t="svc.data.title">Підготовка товарних даних</h3>
+          <p data-t="svc.data.text">Із хаотичних списків постачальників виходить каталог для вашого магазину, з текстами німецькою та англійською.</p>
+          <div class="foot"><div class="price" data-t="svc.data.price">від 30 €<small>Графіка для товарів: 45 € за три зображення</small></div><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </a>
+        <a class="tile w2 tp" href="#pakete" data-reveal style="--d:3">
+          <span class="who" data-t="svc.bundle.who">У пакеті дешевше</span>
+          <h3 data-t="svc.bundle.title">Чим більше послуг разом, тим менше ви платите</h3>
+          <ul class="chips"><li class="chip" data-t="svc.bundle.chip1">дві послуги <b>−10 %</b></li><li class="chip" data-t="svc.bundle.chip2">три й більше <b>−15 %</b></li></ul>
+          <div class="foot"><div class="price" data-t="svc.bundle.price">від 578 €<small>сайт, запис і ШІ-асистент замість 680 €</small></div><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTIONS:START -->
+  <section class="section" id="pakete">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <div>
+          <span class="who" data-t="pak.who">У пакеті дешевше</span>
+          <h2 data-t="pak.title">Чим більше послуг разом, тим <span>менше ви платите</span></h2>
+        </div>
+      </div>
+
+      <div class="pak">
+        <div class="pak-steps">
+          <article class="tile lift pak-step" data-reveal style="--d:0">
+            <h3 data-t="pak.step1.title">Одна послуга</h3>
+            <p data-t="pak.step1.text">Ціна послуги — як зазначено в пропозиції.</p>
+          </article>
+          <article class="tile lift pak-step" data-reveal style="--d:1">
+            <h3 data-t="pak.step2.title">Дві послуги: знижка 10 %</h3>
+            <p data-t="pak.step2.text">Наприклад: сайт і ШІ-асистент разом.</p>
+          </article>
+          <article class="tile lift is-green pak-step" data-reveal style="--d:2">
+            <h3 data-t="pak.step3.title">Три й більше: знижка 15 %</h3>
+            <p data-t="pak.step3.text">Наприклад: сайт, система запису і ШІ-асистент.</p>
+          </article>
+        </div>
+
+        <div class="pak-side">
+          <div class="tile receipt-tile" data-reveal style="--d:1">
+            <span class="who" data-t="pak.receipt.who">Приклад розрахунку</span>
+            <div class="receipt">
+              <div class="rc-row" data-t="pak.row.web"><span>Сайт</span><b>від 100 €</b></div>
+              <div class="rc-row" data-t="pak.row.booking"><span>Система запису</span><b>від 290 €</b></div>
+              <div class="rc-row" data-t="pak.row.assist"><span>ШІ-асистент</span><b>від 290 €</b></div>
+              <div class="rc-row rc-sum" data-t="pak.row.sum"><span>Разом</span><b>680 €</b></div>
+              <div class="rc-total" data-t="pak.row.total"><span>Пакетом від</span><strong>578 €</strong></div>
+            </div>
+          </div>
+          <p class="fine" data-t="pak.fine">Знижка діє на разові ціни послуг, а не на поточні витрати, як-от хостинг чи використання ШІ.</p>
+          <a class="btn green pak-cta" href="#kontakt" data-reveal style="--d:2" data-t="pak.cta">Запитати про пакет</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="beispiele">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2 data-t="demo.head.title">Приклади з <span>демо</span></h2>
+        <p data-t="demo.head.text">Демо-проєкти з вигаданими клієнтами. Цифри отримано в тестах цих демо.</p>
+      </div>
+
+      <div class="demos">
+        <article class="tile lift demo" data-reveal style="--d:0">
+          <div class="shot"><img src="../img/demo-assistent.webp" alt="Вікно чату ШІ-асистента із запитанням про ціну та відповіддю німецькою" data-t-attr="alt:demo.1.alt" width="398" height="637" loading="lazy"></div>
+          <div class="demo-body">
+            <span class="chip" data-t="demo.badge">Демо-проєкт, вигаданий клієнт</span>
+            <h3 data-t="demo.1.title">Ваш бізнес відповідає навіть о десятій вечора</h3>
+            <a class="more" href="../uk/leistungen/ki-assistent/" data-t="demo.more">Докладніше про цю послугу</a>
+            <div class="stats">
+              <div data-t="demo.1.stat1"><b>15 / 15</b><span>тестових запитань із правильною відповіддю</span></div>
+              <div data-t="demo.1.stat2"><b>24 / 7</b><span>відповідає мовами ваших клієнтів</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile lift demo" data-reveal style="--d:1">
+          <div class="shot"><img class="topleft" src="../img/demo-website.webp" alt="Головна сторінка демо-сайту сантехнічної компанії на комп’ютері" data-t-attr="alt:demo.2.alt" width="1200" height="750" loading="lazy"></div>
+          <div class="demo-body">
+            <span class="chip" data-t="demo.badge">Демо-проєкт, вигаданий клієнт</span>
+            <h3 data-t="demo.2.title">З нуля до власного сайту</h3>
+            <a class="more" href="../uk/leistungen/website/" data-t="demo.more">Докладніше про цю послугу</a>
+            <a class="live" href="https://mxlanch0lia.github.io/yilmaz-sanitaer-demo/" target="_blank" rel="noopener"><span data-t="demo.2.live">Подивитися наживо</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <div class="stats">
+              <div data-t="demo.2.stat1"><b>100</b><span>зі 100 у Google PageSpeed на телефоні</span></div>
+              <div data-t="demo.2.stat2"><b>8 / 8</b><span>тестових запитань до чату з правильною відповіддю</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile lift demo" data-reveal style="--d:2">
+          <div class="shot inbox" role="img" aria-label="Відтворена поштова скринька з демо-тесту: п’ять відсортованих заявок, кожна з темою й пріоритетом" data-t-attr="aria-label:demo.3.alt">
+            <div class="mail"><span class="mail-tag" data-t="mail.inbox">Вхідні</span><b data-t="mail.1">Нова заявка: Весілля, 14.06.2027</b><span class="prio high" data-t="mail.prio.high">Пріоритет високий</span></div>
+            <div class="mail"><span class="mail-tag" data-t="mail.inbox">Вхідні</span><b data-t="mail.2">Нова заявка: Сім’я</b><span class="prio normal" data-t="mail.prio.normal">Пріоритет звичайний</span></div>
+            <div class="mail"><span class="mail-tag" data-t="mail.inbox">Вхідні</span><b data-t="mail.3">Нова заявка: Портрет</b><span class="prio normal" data-t="mail.prio.normal">Пріоритет звичайний</span></div>
+            <div class="mail"><span class="mail-tag" data-t="mail.inbox">Вхідні</span><b data-t="mail.4">Нова заявка: Бізнес</b><span class="prio normal" data-t="mail.prio.normal">Пріоритет звичайний</span></div>
+            <div class="mail"><span class="mail-tag" data-t="mail.inbox">Вхідні</span><b data-t="mail.5">Нова заявка: Інше</b><span class="prio low" data-t="mail.prio.low">Пріоритет низький</span></div>
+          </div>
+          <div class="demo-body">
+            <span class="chip" data-t="demo.badge">Демо-проєкт, вигаданий клієнт</span>
+            <h3 data-t="demo.3.title">Кожна заявка відсортована й має чернетку відповіді</h3>
+            <a class="more" href="../uk/leistungen/anfragen/" data-t="demo.more">Докладніше про цю послугу</a>
+            <div class="stats">
+              <div data-t="demo.3.stat1"><b>5 / 5</b><span>тестових заявок правильно розібрано</span></div>
+              <div data-t="demo.3.stat2"><b>&lt; 1 хв</b><span>від надсилання до листа</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile lift demo" data-reveal style="--d:3">
+          <div class="shot"><img class="topleft" src="../img/demo-produktdaten.webp" alt="Два списки постачальників поруч із готовим каталогом із 19 товарів" data-t-attr="alt:demo.4.alt" width="1200" height="721" loading="lazy"></div>
+          <div class="demo-body">
+            <span class="chip" data-t="demo.badge">Демо-проєкт, вигаданий клієнт</span>
+            <h3 data-t="demo.4.title">Із двох списків постачальників — один каталог</h3>
+            <a class="more" href="../uk/leistungen/produktdaten/" data-t="demo.more">Докладніше про цю послугу</a>
+            <div class="stats">
+              <div data-t="demo.4.stat1"><b>19</b><span>чистих товарів із 20 рядків</span></div>
+              <div data-t="demo.4.stat2"><b>0</b><span>вигаданих характеристик товару</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile lift demo wide" data-reveal style="--d:2">
+          <div class="shot"><img class="topleft" src="../img/demo-buchung.webp" alt="Демо онлайн-запису: вибір послуги з тривалістю та ціною" data-t-attr="alt:demo.5.alt" width="1400" height="900" loading="lazy"></div>
+          <div class="demo-body">
+            <span class="chip" data-t="demo.badge">Демо-проєкт, вигаданий клієнт</span>
+            <h3 data-t="demo.5.title">Онлайн-запис прямо на власному сайті</h3>
+            <a class="more" href="../uk/leistungen/buchungssystem/" data-t="demo.more">Докладніше про цю послугу</a>
+            <a class="live" href="https://mxlanch0lia.github.io/lashglow-buchung-demo/" target="_blank" rel="noopener"><span data-t="demo.2.live">Подивитися наживо</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            <div class="stats">
+              <div data-t="demo.5.stat1"><b>5</b><span>кроків від вибору послуги до підтвердження</span></div>
+              <div data-t="demo.5.stat2"><b>3</b><span>мови в демо</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ablauf">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <div>
+          <span class="who" data-t="flow.who">Як усе відбувається</span>
+          <h2 data-t="flow.title">Чотири кроки до <span>результату</span></h2>
+        </div>
+      </div>
+
+      <div class="flow">
+        <article class="tile lift step" data-reveal style="--d:0">
+          <span class="num">1</span>
+          <h3 data-t="flow.1.title">Розмова</h3>
+          <p data-t="flow.1.text">Ви розповідаєте, що вам потрібно, і даєте мені ціни, години та правила.</p>
+        </article>
+        <article class="tile lift step" data-reveal style="--d:1">
+          <span class="num">2</span>
+          <h3 data-t="flow.2.title">Перший варіант</h3>
+          <p data-t="flow.2.text">Ви бачите перший варіант і кажете, що змінити.</p>
+        </article>
+        <article class="tile lift step" data-reveal style="--d:2">
+          <span class="num">3</span>
+          <h3 data-t="flow.3.title">Налаштування й тест</h3>
+          <p data-t="flow.3.text">Я все налаштовую й перевіряю.</p>
+        </article>
+        <article class="tile lift step" data-reveal style="--d:3">
+          <span class="num">4</span>
+          <h3 data-t="flow.4.title">Передача</h3>
+          <p data-t="flow.4.text">Ви отримуєте коротку інструкцію та мою підтримку під час змін.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="prinzipien">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <div>
+          <span class="who" data-t="principles.who">Як я працюю</span>
+          <h2 data-t="principles.title">На що можна <span>покластися</span></h2>
+        </div>
+      </div>
+
+      <div class="tile principles" data-reveal>
+        <div class="principle">
+          <h3 data-t="principles.1.title">Лише ваші дані</h3>
+          <p data-t="principles.1.text">ШІ відповідає та пише лише за вашими даними. Нічого не вигадується.</p>
+        </div>
+        <div class="principle">
+          <h3 data-t="principles.2.title">Контроль залишається у вас</h3>
+          <p data-t="principles.2.text">Записи, відповіді клієнтам і ціни залишаються за вами. Система бере на себе лише підготовку.</p>
+        </div>
+        <div class="principle">
+          <h3 data-t="principles.3.title">Відкрито про ШІ</h3>
+          <p data-t="principles.3.text">Я працюю з підтримкою ШІ та кажу про це. Кожен результат перевіряю й тестую сам.</p>
+        </div>
+        <div class="principle">
+          <h3 data-t="principles.4.title">Підтримка після передачі</h3>
+          <p data-t="principles.4.text">Допоможу, якщо щось потрібно змінити, переналаштувати чи додати.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ueber-mich">
+    <div class="wrap about">
+      <div class="about-art" data-reveal style="--d:0" aria-hidden="true"><span class="a-arch"></span><span class="a-ball"></span><span class="a-pearl"></span></div>
+      <div class="about-text" data-reveal style="--d:1">
+        <h2 data-t="about.title">Про <span>мене</span></h2>
+        <p class="about-name">Andrii</p>
+        <p class="about-role" data-t="about.role">Автоматизація зі ШІ для малого бізнесу · Гамбург</p>
+        <ul class="chips">
+          <li class="chip" data-t="about.chip1">Німецька</li>
+          <li class="chip" data-t="about.chip2">Англійська</li>
+          <li class="chip" data-t="about.chip3">Російська</li>
+          <li class="chip" data-t="about.chip4">Українська</li>
+        </ul>
+        <p class="about-copy" data-t="about.copy1">Уже рік я займаюся автоматизацією та розробкою за допомогою ШІ — у власних, некомерційних проєктах. Моя мета — зробити так, щоб ІТ і ШІ в малому бізнесі Гамбурга та околиць краще працювали разом і справді використовувалися щодня.</p>
+        <p class="about-copy" data-t="about.copy2">Я відкрито працюю з підтримкою ШІ та сам перевіряю кожен результат.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="fragen">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2 data-t="faq.title">Запитання та <span>відповіді</span></h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="tile faq" data-reveal style="--d:0">
+          <summary><span data-t="faq.1.q">Які формати файлів я можу вам надіслати?</span><span class="plus" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p data-t="faq.1.a">CSV, XLSX або Google Sheets. PDF — лише якщо таблиці можна скопіювати.</p></div>
+        </details>
+        <details class="tile faq" data-reveal style="--d:1">
+          <summary><span data-t="faq.2.q">Ви вигадуєте відсутні дані про товар?</span><span class="plus" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p data-t="faq.2.a">Ні. Відсутні значення залишаються порожніми й потрапляють до списку запитань.</p></div>
+        </details>
+        <details class="tile faq" data-reveal style="--d:2">
+          <summary><span data-t="faq.3.q">Чи потрібна мені нова система запису?</span><span class="plus" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p data-t="faq.3.a">Ні. Асистент лише веде ваших клієнтів до того запису, який ви вже використовуєте.</p></div>
+        </details>
+        <details class="tile faq" data-reveal style="--d:3">
+          <summary><span data-t="faq.4.q">Які мови можливі?</span><span class="plus" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p data-t="faq.4.a">Будь-які, якими користуються ваші клієнти. Німецьку, англійську, російську й українську перевірено в демо.</p></div>
+        </details>
+        <details class="tile faq" data-reveal style="--d:0">
+          <summary><span data-t="faq.5.q">Чи відповідає ШІ моїм клієнтам сам під час сортування заявок?</span><span class="plus" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p data-t="faq.5.a">Ні. Він готує чернетку; відповідь надсилаєте ви самі.</p></div>
+        </details>
+        <details class="tile faq" data-reveal style="--d:1">
+          <summary><span data-t="faq.6.q">Кому належать домен і хостинг?</span><span class="plus" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p data-t="faq.6.a">Вам. І те, і те реєструється на ваше ім’я; я допомагаю з вибором і налаштуванням. Річну плату ви вносите безпосередньо постачальнику послуг.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="kontakt">
+    <div class="wrap">
+      <div class="tile is-green contact-tile" data-reveal>
+        <h2 data-t="contact.title">Чим можу допомогти?</h2>
+        <p data-t="contact.text">Напишіть або зателефонуйте мені. Я чесно скажу, що має сенс і скільки це коштує.</p>
+        <div class="contact-actions">
+          <a class="btn on-green" href="tel:+491608436555">+49 160 8436555</a>
+          <a class="btn on-green" href="mailto:andrii.automate@gmail.com">andrii.automate@gmail.com</a>
+          <a class="btn on-green" href="https://fiverr.com/andrii_automate" target="_blank" rel="noopener">Fiverr</a>
+        </div>
+      </div>
+      <p class="fine" data-t="contact.fine">Я відкрито працюю з підтримкою ШІ та сам перевіряю кожен результат. Показані приклади взяті з демо-проєктів із вигаданими клієнтами; усі цифри отримано в тестах цих демо, а не в роботі з реальними клієнтами.</p>
+    </div>
+  </section>
+  <!-- SECTIONS:END -->
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p data-t="footer.text">Andrii · автоматизація зі ШІ, Гамбург</p>
+    <p class="legal-links"><a href="../uk/impressum.html" data-t="footer.imprint">Impressum</a> · <a href="../uk/datenschutz.html" data-t="footer.privacy">Конфіденційність</a></p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+491608436555" data-t="callbar">Зателефонувати · +49 160 8436555</a>
+<script src="../js/site.js" defer></script>
+</body>
+</html>
