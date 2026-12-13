@@ -231,6 +231,7 @@
     var md = document.querySelector('meta[name="description"]');
     if (md && dict['meta.description']) md.setAttribute('content', dict['meta.description']);
     root.lang = l;
+    relink(l);
     [].forEach.call(document.querySelectorAll('.lang-list a'), function (a) {
       if (a.hreflang === l) {
         a.setAttribute('aria-current', 'true');
@@ -265,6 +266,15 @@
     }
     current = -2; mark();
     if (jobs.length) requestAnimationFrame(frame); else langBusy = false;
+  }
+  /* links to other pages of the site follow the chosen language (they were built for the page's first language) */
+  function relink(l) {
+    [].forEach.call(document.querySelectorAll('a[href]'), function (a) {
+      if (a.closest('.lang-list') || a.getAttribute('href').charAt(0) === '#' || a.href.indexOf(BASE) !== 0) return;
+      var rest = a.href.slice(BASE.length).replace(/^(en|ru|uk)\//, '');
+      if (/^[^?#]*\.(?!html)[a-z0-9]+([?#]|$)/i.test(rest)) return;      /* a file, not a page */
+      a.href = BASE + (l === 'de' ? '' : l + '/') + rest;
+    });
   }
   function switchLang(l, href, push) {
     if (langBusy || l === root.lang) return;
