@@ -68,7 +68,7 @@
 .about{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:70px;align-items:center}
 .about-art{position:relative;justify-self:center;width:100%;max-width:400px;aspect-ratio:1/1}
 .a-arch{position:absolute;left:8%;top:6%;width:52%;height:88%;border-radius:999px 999px 0 0;background:linear-gradient(120deg,var(--stone-a),var(--stone-b));box-shadow:22px 28px 50px var(--lo),var(--edge)}
-.a-ball{position:absolute;right:4%;bottom:6%;width:58%;aspect-ratio:1/1;border-radius:50%;background:radial-gradient(circle at 30% 26%,#6DB398 0%,var(--green-2) 30%,var(--green) 58%,var(--green-d) 100%);box-shadow:26px 36px 60px var(--green-glow),inset -14px -18px 40px rgba(0,0,0,.22)}
+.a-ball{position:absolute;right:4%;bottom:6%;width:58%;aspect-ratio:1/1;border-radius:50%;background:radial-gradient(circle at 30% 26%,var(--green-hi) 0%,var(--green-2) 30%,var(--green) 58%,var(--green-d) 100%);box-shadow:26px 36px 60px var(--green-glow),inset -14px -18px 40px rgba(0,0,0,.22)}
 .a-pearl{position:absolute;left:0;bottom:2%;width:22%;aspect-ratio:1/1;border-radius:50%;background:radial-gradient(circle at 32% 28%,var(--pearl-a) 0%,var(--pearl-b) 45%,var(--pearl-c) 100%);box-shadow:12px 16px 26px var(--lo-l)}
 .about-copy + .about-copy{margin-top:14px}
 .about-text h2{margin-bottom:22px}

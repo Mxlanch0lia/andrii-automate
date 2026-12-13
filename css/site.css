@@ -7,7 +7,7 @@
 :root{
   color-scheme:light;
   --bg:#E7EAE8; --surface:#EEF1EF; --ink:#14201B; --body:#3C4A44; --muted:#5B6862;
-  --green:#1F5A46; --green-2:#2F7A60; --green-d:#123A2D; --accent:#1F5A46;
+  --green:#1F5A46; --green-2:#2F7A60; --green-d:#123A2D; --accent:#1F5A46; --green-hi:var(--green-hi); --green-sh:rgba(18,58,45,.5);
   --line:rgba(20,32,27,.09);
   --hi:rgba(255,255,255,.95); --lo:rgba(150,163,157,.55); --lo-l:rgba(140,154,148,.62);
   --edge:inset 1px 1px 0 #fff;
@@ -24,14 +24,15 @@
 }
 :root[data-theme="dark"]{
   color-scheme:dark;
-  --bg:#19201D; --surface:#1F2724; --ink:#EAF0EC; --body:#C2CDC7; --muted:#93A19A;
-  --accent:#5FC2A0;
-  --line:rgba(234,240,236,.09);
+  --bg:#171B22; --surface:#1D222B; --ink:#E9EDF3; --body:#C0C8D4; --muted:#909AA8;
+  --green:#23408F; --green-2:#3A5CBB; --green-d:#14265C; --green-hi:#7C99E6; --green-sh:rgba(12,22,58,.6);
+  --accent:#86A8F7;
+  --line:rgba(233,237,243,.09);
   --hi:rgba(255,255,255,.055); --lo:rgba(0,0,0,.55); --lo-l:rgba(0,0,0,.66);
   --edge:inset 1px 1px 0 rgba(255,255,255,.07);
   --press:inset 5px 5px 12px rgba(0,0,0,.55),inset -4px -4px 10px rgba(255,255,255,.05);
-  --green-glow:rgba(47,122,96,.30);
-  --stone-a:#2B3531; --stone-b:#171D1B; --pearl-a:#F4F6F5; --pearl-b:#B9C3BE; --pearl-c:#6F7C76;
+  --green-glow:rgba(45,80,180,.34);
+  --stone-a:#2A303B; --stone-b:#15191F; --pearl-a:#F4F5F7; --pearl-b:#B9BFC9; --pearl-c:#6F7683;
 }
 
 *{box-sizing:border-box}
@@ -111,7 +112,7 @@ h1 span,h2 span{color:var(--accent)}
 .scene{position:relative;height:656px;--px:0;--py:0}
 .scene > *{translate:calc(var(--px)*var(--depth,0)*1px) calc(var(--py)*var(--depth,0)*1px);transition:translate .9s var(--ease)}
 .ball{position:absolute;border-radius:50%}
-.ball.g{--depth:-26;width:330px;height:330px;right:-34px;top:-6px;background:radial-gradient(circle at 30% 26%,#6DB398 0%,var(--green-2) 30%,var(--green) 58%,var(--green-d) 100%);box-shadow:30px 44px 70px var(--green-glow),inset -18px -22px 50px rgba(0,0,0,.22)}
+.ball.g{--depth:-26;width:330px;height:330px;right:-34px;top:-6px;background:radial-gradient(circle at 30% 26%,var(--green-hi) 0%,var(--green-2) 30%,var(--green) 58%,var(--green-d) 100%);box-shadow:30px 44px 70px var(--green-glow),inset -18px -22px 50px rgba(0,0,0,.22)}
 .ball.w{--depth:34;width:118px;height:118px;right:-26px;bottom:74px;background:radial-gradient(circle at 32% 28%,var(--pearl-a) 0%,var(--pearl-b) 45%,var(--pearl-c) 100%);box-shadow:16px 22px 34px var(--lo-l)}
 .archy{--depth:-12;position:absolute;left:6px;top:36px;width:170px;height:300px;border-radius:999px 999px 0 0;background:linear-gradient(120deg,var(--stone-a),var(--stone-b));box-shadow:20px 26px 46px var(--lo),var(--edge)}
 .sheet{--depth:10;position:absolute;left:54px;top:84px;width:400px;padding:26px 28px 24px;border-radius:30px;background:var(--surface);box-shadow:var(--raise-l),var(--edge);transform:rotate(-3deg)}
@@ -122,7 +123,7 @@ h1 span,h2 span{color:var(--accent)}
 .sheet li span:last-child{font-weight:700;white-space:nowrap}
 .sheet .ft{margin:16px 0 0;padding:13px 16px;border-radius:16px;box-shadow:var(--press);font-size:15px;line-height:1.35;color:var(--accent);font-weight:600}
 .face{--depth:22;position:absolute;left:0;bottom:6px;display:flex;align-items:center;gap:14px;padding:10px 24px 10px 10px;border-radius:999px;background:var(--surface);box-shadow:var(--raise-l),var(--edge);font-size:15px;line-height:1.3;color:var(--muted)}
-.face i{flex:none;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#6DB398,var(--green-2) 35%,var(--green) 62%,var(--green-d));box-shadow:5px 7px 14px var(--green-glow)}
+.face i{flex:none;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 32% 28%,var(--green-hi),var(--green-2) 35%,var(--green) 62%,var(--green-d));box-shadow:5px 7px 14px var(--green-glow)}
 .face b{display:block;font-size:19px;font-weight:700;color:var(--ink);letter-spacing:-.02em}
 
 /* ---------- shared section pieces (use these in every section) ---------- */
@@ -271,5 +272,5 @@ html.theme-fade *,html.theme-fade *::before,html.theme-fade *::after{transition:
   .t1 p{font-size:18px}
   .t1 .price{font-size:44px}
   .t1{min-height:420px}
-  .callbar{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:40;height:56px;border-radius:999px;align-items:center;justify-content:center;font-weight:600;color:#fff;background:linear-gradient(160deg,var(--green-2),var(--green) 60%,var(--green-d));box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 16px 34px rgba(18,58,45,.5);view-transition-name:callbar}
+  .callbar{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:40;height:56px;border-radius:999px;align-items:center;justify-content:center;font-weight:600;color:#fff;background:linear-gradient(160deg,var(--green-2),var(--green) 60%,var(--green-d));box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 16px 34px var(--green-sh);view-transition-name:callbar}
 }
