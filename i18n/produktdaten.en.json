@@ -12,7 +12,7 @@
  "lang.label": "Choose language",
  "theme.dark": "Switch to dark design",
  "theme.light": "Switch to light design",
- "footer.text": "Andrii · AI automation, Hamburg",
+ "footer.text": "Bass Automate · AI automation, Hamburg",
  "footer.imprint": "Impressum",
  "footer.privacy": "Privacy",
  "callbar": "Call · +49 160 8436555",
@@ -99,6 +99,6 @@
  "rel.buchungssystem.price": "from 290 €",
  "rel.anfragen.name": "Sorting enquiries automatically",
  "rel.anfragen.price": "from 90 €",
- "meta.title": "Preparing product data with AI · Andrii",
+ "meta.title": "Preparing product data with AI · Bass Automate",
  "meta.description": "Preparing product data with AI: consistent prices, weights and categories, texts in German and English."
 }
